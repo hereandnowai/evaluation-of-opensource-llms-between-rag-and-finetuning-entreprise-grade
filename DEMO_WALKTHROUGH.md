@@ -2,12 +2,12 @@
   <img src="https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/logo-of-here-and-now-ai.png" alt="HERE AND NOW AI Logo" width="200">
 </p>
 
-# 🎓 RAG & Fine-Tuning — A Complete Demo Walkthrough
+# 🎓 Enterprise Evaluation: RAG vs. Fine-Tuning — Complete Walkthrough
 
 ### *AI is Good*
 
-> **Audience**: Students learning about Retrieval-Augmented Generation (RAG) and Fine-Tuning.
-> **Goal**: Understand _why_ these techniques exist and walk through every file in this project step by step.
+> **Audience**: Enterprise AI teams and students evaluating Open-Source LLMs.
+> **Goal**: Compare RAG (Retrieval-Augmented Generation) and Fine-Tuning strategies for private data integration.
 
 ---
 

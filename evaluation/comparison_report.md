@@ -2,11 +2,11 @@
   <img src="https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/logo-of-here-and-now-ai.png" alt="HERE AND NOW AI Logo" width="200">
 </p>
 
-# Comparison of Local AI Architectures for Ruthran Raghavan's Profile
+# Enterprise Grade Evaluation of Open-Source LLMs: RAG vs. Fine-Tuning
 
 ### *AI is Good*
 
-This document evaluates three architectural approaches implemented by **HERE AND NOW AI** using local Open Source Software (OSS) models.
+This document provides an enterprise-grade evaluation of three architectural approaches implemented by **HERE AND NOW AI** using local Open Source Software (OSS) models.
 
 ---
 

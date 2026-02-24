@@ -2,11 +2,11 @@
   <img src="https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/logo-of-here-and-now-ai.png" alt="HERE AND NOW AI Logo" width="300">
 </p>
 
-# 🧠 RAG & Fine-Tuning: Empowering AI with Your Data
+# 🧠 Evaluation of Open-Source LLMs: RAG vs. Fine-Tuning (Enterprise Grade)
 
 ### *AI is Good*
 
-Welcome to the **RAG & Fine-Tuning Demo** project, a comprehensive guide and implementation of modern AI techniques to bridge the gap between general LLMs and domain-specific knowledge. Created by **HERE AND NOW AI**, this project showcases how to transform a standard LLM into a specialized expert on a private profile—specifically, the professional profile of **Ruthran Raghavan**, Chief AI Scientist at HERE AND NOW AI.
+Welcome to the **Enterprise-Grade Evaluation of Open-Source LLMs**, a comprehensive comparison between Retrieval-Augmented Generation (RAG) and Fine-Tuning. Created by **HERE AND NOW AI**, this project demonstrates how to optimize local LLMs for specific domain knowledge—specifically, the professional profile of **Ruthran Raghavan**, Chief AI Scientist at HERE AND NOW AI.
 
 ---
 
